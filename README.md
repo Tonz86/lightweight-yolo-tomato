@@ -1,8 +1,9 @@
 # Lightweight YOLO + Data Augmentation untuk Ketahanan Deteksi Penyakit Daun Tomat
 
 Tugas Citra dan Visi Komputer
-Nama : Toni Akbar Sebastiansyah
-NIM : 242410102004
+
+**Nama :** Toni Akbar Sebastiansyah
+**NIM :** 242410102004
 
 ## Deskripsi
 Menguji apakah data augmentation (termasuk augmentasi cuaca sintetis: kabut, hujan, cahaya kuat, cahaya redup, blur) meningkatkan ketahanan model YOLO ringan (YOLO11n, sekitar 2,6 juta parameter) terhadap kondisi lingkungan nyata. Tiga eksperimen dibandingkan: `baseline` (tanpa augmentasi), `aug` (augmentasi standar), dan `aug_weather` (augmentasi standar + gambar bercuaca sintetis).
