@@ -18,7 +18,7 @@ Menguji apakah data augmentation (termasuk augmentasi cuaca sintetis: kabut, huj
 | `hasil_eksperimen_tomato_yolo.xlsx` | tabel dan grafik ringkasan hasil |
 
 ## Dataset
-[ISI LINK DATASET ROBOFLOW] (format YOLOv8: train/valid/test). Dataset tidak diupload ke repo ini.
+(https://universe.roboflow.com/dyploma/tomato-leaf-diseases-4xa5i)
 
 ## Cara menjalankan
 1. Buka `tomato_yolo_colab_final.ipynb` di Google Colab dan aktifkan GPU T4.
